@@ -9,3 +9,6 @@ packages:
 
 allowBuilds:
   esbuild: true
+minimumReleaseAgeExclude:
+  # Renovate security update: http-proxy-middleware@4.2.2
+  - http-proxy-middleware@4.2.2
