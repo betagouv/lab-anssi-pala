@@ -9,3 +9,6 @@ packages:
 
 allowBuilds:
   esbuild: true
+minimumReleaseAgeExclude:
+  # Renovate security update: vite@7.3.8
+  - vite@7.3.8
